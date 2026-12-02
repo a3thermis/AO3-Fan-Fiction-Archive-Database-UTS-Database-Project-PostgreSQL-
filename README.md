@@ -12,6 +12,10 @@ Built for the UTS subject 32606 Database (Spring 2026).
 - A work can have many **additional tags** (e.g. Angst, Fluff) and many **relationships** (character pairings). Each tag or relationship can be used by many works.
 - Each fandom has its own **characters**, and fandoms are grouped into categories (Anime & Manga, Movies, TV Shows, Video Games, etc.).
 
+## Entity Relationship Diagram
+
+![ERD](doc/erd.png)
+
 ## Tables
 
 | Table | Purpose |
