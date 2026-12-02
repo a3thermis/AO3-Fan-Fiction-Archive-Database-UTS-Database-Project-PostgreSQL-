@@ -12,10 +12,6 @@ Built for the UTS subject 32606 Database (Spring 2026).
 - A work can have many **additional tags** (e.g. Angst, Fluff) and many **relationships** (character pairings). Each tag or relationship can be used by many works.
 - Each fandom has its own **characters**, and fandoms are grouped into categories (Anime & Manga, Movies, TV Shows, Video Games, etc.).
 
-## Entity Relationship Diagram
-
-![ERD](docs/erd.png)
-
 ## Tables
 
 | Table | Purpose |
@@ -66,13 +62,6 @@ psql -d your_database -f queries.sql
 
 `schema.sql` drops existing tables first, so it can be run repeatedly.
 
-## Possible improvements
-
-- Add `UNIQUE (WorkNo, ChapterNo)` so a work cannot have two chapters with the same number, and require `ChapterNo >= 1`
-- Replace `NATURAL JOIN` with explicit `JOIN ... ON` so queries don't break if column names change
-- Use `NOT EXISTS` instead of `NOT IN` in subqueries to handle `NULL` values safely
-- Link relationships to the characters they include
-
 ## Project files
 
 ```
@@ -82,5 +71,4 @@ ao3-database/
 ├── queries.sql         Example queries and constraint tests
 └── docs/
     ├── erd.png         Entity relationship diagram
-    └── presentation.pdf
 ```
